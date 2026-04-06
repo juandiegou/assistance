@@ -9,7 +9,7 @@ httpx==0.28.0
 idna==3.10
 jiter==0.8.0
 openai==1.56.1
-pyasn1==0.6.1
+pyasn1==0.6.3
 pydantic==2.10.3
 pydantic_core==2.27.1
 python-dotenv==1.0.1
